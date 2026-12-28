@@ -22,7 +22,7 @@
  
  paperCheckstyle {
 -    directoriesToSkipFile = layout.projectDirectory.file(".checkstyle/ignored_directories.txt")
-+    directoriesToSkipFile = layout.projectDirectory.file("paper-server/.checkstyle/ignored_directories.txt")
++    directoriesToSkipFile = rootProject.layout.projectDirectory.file("paper-server/.checkstyle/ignored_directories.txt")
 +}
 +tasks.named<io.papermc.paperweight.checkstyle.tasks.MergeCheckstyleConfigs>("mergeCheckstyleConfigs") {
 +    overrideConfigFile.set(rootProject.layout.projectDirectory.file("paper-server/.checkstyle/checkstyle.xml"))
