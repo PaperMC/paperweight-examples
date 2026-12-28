@@ -12,6 +12,8 @@ build
 /fork-api/build.gradle.kts
 /paper-api
 /paper-api-generator
+/paper-checkstyle
 /fork-checkstyle/build.gradle.kts
 
+.checkstyle/
 .idea/
