@@ -1,0 +1,18 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Strokkur24 <strokkur.24@gmail.com>
+Date: Mon, 28 Dec 2026 19:06:32 +0100
+Subject: [PATCH] feature 1
+
+
+diff --git a/src/main/java/io/papermc/paper/brigadier/NullCommandSender.java b/src/main/java/io/papermc/paper/brigadier/NullCommandSender.java
+index 1f30f90845f07a47cb1596019edb8fa05d5976dc..c3b1461ac1d8527ddb978ddcef26e048d0a21860 100644
+--- a/src/main/java/io/papermc/paper/brigadier/NullCommandSender.java
++++ b/src/main/java/io/papermc/paper/brigadier/NullCommandSender.java
+@@ -24,6 +24,7 @@ public final class NullCommandSender implements CommandSender {
+ 
+     private NullCommandSender() {
+         // file patch
++        // feature patch
+     }
+ 
+     @Override
