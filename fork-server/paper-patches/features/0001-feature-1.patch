@@ -1,18 +1,18 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
-From: Jason Penilla <11360596+jpenilla@users.noreply.github.com>
-Date: Sun, 15 Dec 2024 00:07:29 -0700
+From: Strokkur24 <strokkur.24@gmail.com>
+Date: Mon, 28 Dec 2026 19:06:32 +0100
 Subject: [PATCH] feature 1
 
 
-diff --git a/src/main/java/com/destroystokyo/paper/block/CraftBlockSoundGroup.java b/src/main/java/com/destroystokyo/paper/block/CraftBlockSoundGroup.java
-index 054ee606e7c36712e474e2b7093b436e043e6262..9d395898511ed5b408dacfb9c796baacb18b9430 100644
---- a/src/main/java/com/destroystokyo/paper/block/CraftBlockSoundGroup.java
-+++ b/src/main/java/com/destroystokyo/paper/block/CraftBlockSoundGroup.java
-@@ -20,6 +20,7 @@ public class CraftBlockSoundGroup implements BlockSoundGroup {
-     @Override
-     public Sound getStepSound() {
+diff --git a/src/main/java/io/papermc/paper/brigadier/NullCommandSender.java b/src/main/java/io/papermc/paper/brigadier/NullCommandSender.java
+index 1f30f90845f07a47cb1596019edb8fa05d5976dc..c3b1461ac1d8527ddb978ddcef26e048d0a21860 100644
+--- a/src/main/java/io/papermc/paper/brigadier/NullCommandSender.java
++++ b/src/main/java/io/papermc/paper/brigadier/NullCommandSender.java
+@@ -24,6 +24,7 @@ public final class NullCommandSender implements CommandSender {
+ 
+     private NullCommandSender() {
          // file patch
 +        // feature patch
-         return CraftSound.minecraftToBukkit(soundEffectType.getStepSound());
      }
  
+     @Override
