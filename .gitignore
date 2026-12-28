@@ -15,5 +15,5 @@ build
 /paper-checkstyle
 /fork-checkstyle/build.gradle.kts
 
-.checkstyle/
+/.checkstyle
 .idea/
