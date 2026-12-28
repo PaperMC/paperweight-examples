@@ -11,7 +11,7 @@ plugins {
 
 rootProject.name = "fork"
 
-for (name in listOf("fork-api", "fork-server")) {
+for (name in listOf("fork-api", "fork-server", "fork-checkstyle")) {
     include(name)
     file(name).mkdirs()
 }
