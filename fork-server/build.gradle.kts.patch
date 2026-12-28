@@ -1,6 +1,6 @@
 --- a/paper-server/build.gradle.kts
 +++ b/paper-server/build.gradle.kts
-@@ -25,6 +_,17 @@
+@@ -25,13 +_,27 @@
      minecraftVersion = providers.gradleProperty("mcVersion")
      gitFilePatches = false
  
@@ -18,6 +18,17 @@
      //updatingMinecraft {
      //    oldPaperCommit = "26e0e6344fe7625e70cdf32b89e7aea11d6fb3b2"
      //}
+ }
+ 
+ paperCheckstyle {
+-    directoriesToSkipFile = layout.projectDirectory.file(".checkstyle/ignored_directories.txt")
++    directoriesToSkipFile = layout.projectDirectory.file("paper-server/.checkstyle/ignored_directories.txt")
++}
++tasks.named<io.papermc.paperweight.checkstyle.tasks.MergeCheckstyleConfigs>("mergeCheckstyleConfigs") {
++    overrideConfigFile.set(rootProject.layout.projectDirectory.file("paper-server/.checkstyle/checkstyle.xml"))
+ }
+ 
+ tasks.generateDevelopmentBundle {
 @@ -93,6 +_,16 @@
      }
  }
